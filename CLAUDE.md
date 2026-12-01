@@ -30,10 +30,10 @@ install commands use npm; use bun here.
   TypeScript is pinned to 5.5.3, the version roblox-ts 3.0.0 bundles.
 - Rojo 7.7 (`aftman.toml`) builds the game's place from `default.project.json`.
 - **Flamework v2 beta:** `@flamework-experimental/core` and `testing`, and
-  `@flamework-experimental/transformer`, the tsconfig plugin, all pinned exactly at 2.0.0-beta.0.
+  `@flamework-experimental/transformer`, the tsconfig plugin, all pinned exactly at 2.0.0-beta.1.
   Every package shares one version; upgrade them together.
-  - The package names core as a peer dependency as `^2.0.0-beta.0` and as a dev dependency at
-    exactly 2.0.0-beta.0: change both with the root's.
+  - The package names core as a peer dependency as `^2.0.0-beta.1` and as a dev dependency at
+    exactly 2.0.0-beta.1: change both with the root's.
 - Package manager: bun, one lockfile (`bun.lock`). The root is a workspace with `package/` in it.
 
 ## Commands
@@ -49,7 +49,7 @@ install commands use npm; use bun here.
   commas.
 - Add a package the plugin uses to `package/package.json`, from `package/` (`bun add <name>`), and
   pin it in `package/tsconfig.json` `paths`; one the game alone uses goes in the root. Add a
-  `@flamework-experimental/*` package with `bun add --exact <name>@2.0.0-beta.0`, the version the
+  `@flamework-experimental/*` package with `bun add --exact <name>@2.0.0-beta.1`, the version the
   others have.
 - Publish from `package/` with `bun publish`, after setting its `version`; `prepublishOnly` builds
   it.
