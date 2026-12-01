@@ -5,14 +5,14 @@
     "": {
       "name": "flamework-template",
       "dependencies": {
-        "@flamework-experimental/components": "2.0.0-beta.0",
-        "@flamework-experimental/core": "2.0.0-beta.0",
-        "@flamework-experimental/networking": "2.0.0-beta.0",
-        "@flamework-experimental/testing": "2.0.0-beta.0",
+        "@flamework-experimental/components": "2.0.0-beta.1",
+        "@flamework-experimental/core": "2.0.0-beta.1",
+        "@flamework-experimental/networking": "2.0.0-beta.1",
+        "@flamework-experimental/testing": "2.0.0-beta.1",
         "@rbxts/services": "^1.6.0",
       },
       "devDependencies": {
-        "@flamework-experimental/transformer": "2.0.0-beta.0",
+        "@flamework-experimental/transformer": "2.0.0-beta.1",
         "@rbxts/compiler-types": "^3.0.0-types.0",
         "@rbxts/types": "^1.0.955",
         "prettier": "^3.8.1",
@@ -22,15 +22,15 @@
     },
   },
   "packages": {
-    "@flamework-experimental/components": ["@flamework-experimental/components@2.0.0-beta.0", "", { "dependencies": { "@rbxts/maid": "^1.0.0-ts.1", "@rbxts/services": "^1.1.5", "@rbxts/signal": "^1.0.3", "@rbxts/t": "^3.1.0" }, "peerDependencies": { "@flamework-experimental/core": "^2.0.0-beta.0" } }, "sha512-dofSGAA4KR9bq2EyH1PTUGy/qmDLdh+TYsWnvQzldJ7JvJ7zWGLleKrFP4jgwhLfO+p00mLPnbv48XWn/Bf0yg=="],
+    "@flamework-experimental/components": ["@flamework-experimental/components@2.0.0-beta.1", "", { "dependencies": { "@rbxts/maid": "^1.0.0-ts.1", "@rbxts/services": "^1.1.5", "@rbxts/signal": "^1.0.3", "@rbxts/t": "^3.1.0" }, "peerDependencies": { "@flamework-experimental/core": "^2.0.0-beta.1" } }, "sha512-SYeE/vTGm4kWPR9ycvExlGCeanxZO41uOYaovJz8g60kARHWXe7a1Wk0vbuEVq0xjGUdYANWTSLi6E7XAN8Mkw=="],
 
-    "@flamework-experimental/core": ["@flamework-experimental/core@2.0.0-beta.0", "", { "dependencies": { "@rbxts/maid": "^1.0.0-ts.1", "@rbxts/object-utils": "^1.0.4", "@rbxts/services": "^1.1.4", "@rbxts/signal": "^1.0.3", "@rbxts/t": "^3.1.0" }, "peerDependencies": { "@flamework-experimental/transformer": "^2.0.0-beta.0" }, "optionalPeers": ["@flamework-experimental/transformer"] }, "sha512-k0DW9l4pfCp6cfEnUAM1xFs4q+IJ9Y9fI5qn/h/738Q8wqVwOQEQU/XLO8Gtqy1FDN2jwZC3M/l/xfizm8EbSQ=="],
+    "@flamework-experimental/core": ["@flamework-experimental/core@2.0.0-beta.1", "", { "dependencies": { "@rbxts/maid": "^1.0.0-ts.1", "@rbxts/object-utils": "^1.0.4", "@rbxts/services": "^1.1.4", "@rbxts/signal": "^1.0.3", "@rbxts/t": "^3.1.0" }, "peerDependencies": { "@flamework-experimental/transformer": "^2.0.0-beta.1" }, "optionalPeers": ["@flamework-experimental/transformer"] }, "sha512-4YfL4l92hz57R1Efuu+6oR8uIT9It/AOcbvtz0JbCRg0UEBXhjc8sqxY9RBbJsR6XNBi/r6IyOEFP1BDFubkaQ=="],
 
-    "@flamework-experimental/networking": ["@flamework-experimental/networking@2.0.0-beta.0", "", { "dependencies": { "@rbxts/object-utils": "^1.0.4", "@rbxts/services": "^1.1.5", "@rbxts/t": "^3.1.0" }, "peerDependencies": { "@flamework-experimental/core": "^2.0.0-beta.0" } }, "sha512-WAcudyIuTFcm8mLE9D4yi2bzDIMgU2VYlJjilFDoE0FCa5iFxSwH/epFOGSbBqCPyChgfSLCnnKhalslY+BJ7w=="],
+    "@flamework-experimental/networking": ["@flamework-experimental/networking@2.0.0-beta.1", "", { "dependencies": { "@rbxts/object-utils": "^1.0.4", "@rbxts/services": "^1.1.5", "@rbxts/t": "^3.1.0" }, "peerDependencies": { "@flamework-experimental/core": "^2.0.0-beta.1" } }, "sha512-NyE/IBVYLmPEyfN5biE/48a6JGip6/5OH7wSy7qdagCEQPideQN6mw557UsSNz9zj9cQjXlzkuCgeoRVt1SPLA=="],
 
-    "@flamework-experimental/testing": ["@flamework-experimental/testing@2.0.0-beta.0", "", { "dependencies": { "@rbxts/services": "^1.1.5", "@rbxts/t": "^3.1.0" }, "peerDependencies": { "@flamework-experimental/core": "^2.0.0-beta.0", "@flamework-experimental/transformer": "^2.0.0-beta.0" }, "bin": { "flamework-test": "cli/src/cli.ts" } }, "sha512-KAQVKxhY/B+2qh8zpYgTJu6XEXFMstGkz68MFQ+N9IcZhfci+ESQnfwsYnzH1ngvYg569Rws59NIlCPjVDxINA=="],
+    "@flamework-experimental/testing": ["@flamework-experimental/testing@2.0.0-beta.1", "", { "dependencies": { "@rbxts/services": "^1.1.5", "@rbxts/t": "^3.1.0" }, "peerDependencies": { "@flamework-experimental/core": "^2.0.0-beta.1" }, "bin": { "flamework-test": "cli/src/cli.ts" } }, "sha512-3aHrFxwQw9fIOPep5e/XVQdlF2K0WZA5nSMx5Pq9hk4qaaLX9BrxZ9RL+zqvUTyzN/XyNB0EcjENWeXNzxL+dg=="],
 
-    "@flamework-experimental/transformer": ["@flamework-experimental/transformer@2.0.0-beta.0", "", { "dependencies": { "@roblox-ts/path-translator": "^1.1.0", "@roblox-ts/rojo-resolver": "^1.1.0", "ajv": "^8.6.3", "chalk": "^4.1.2", "fs-extra": "^10.0.0", "glob": "9.3", "hashids": "^2.2.8", "normalize-package-data": "^3.0.3", "uuid": "^8.3.2" }, "peerDependencies": { "typescript": "*" } }, "sha512-9pRN/9ySdTzJv6YNW2WfqMsWBO9uMbsKNViHql7A/20rNZF3jFfouza/Ani8wyinRXw407m5HQ2Qn47YBUdXbA=="],
+    "@flamework-experimental/transformer": ["@flamework-experimental/transformer@2.0.0-beta.1", "", { "dependencies": { "@roblox-ts/path-translator": "^1.1.0", "@roblox-ts/rojo-resolver": "^1.1.0", "ajv": "^8.6.3", "chalk": "^4.1.2", "fs-extra": "^10.0.0", "glob": "9.3", "hashids": "^2.2.8", "normalize-package-data": "^3.0.3", "uuid": "^8.3.2" }, "peerDependencies": { "typescript": "*" } }, "sha512-7GclAVFf3q7ohxFCBH/AR6/FGemKmuIdhTfMbq2uTN28hQi+0K7b9dhf7DcGEF7TQNfiNn8sVGNDZurp6/vgAw=="],
 
     "@rbxts/compiler-types": ["@rbxts/compiler-types@3.0.0-types.0", "", {}, "sha512-VGOHJPoL7+56NTatMGqQj3K7xWuzEV+aP4QD5vZiHu+bcff3kiTmtoadaF6NkJrmwfFAvbsd4Dg764ZjWNceag=="],
 
