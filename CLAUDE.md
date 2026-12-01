@@ -28,7 +28,7 @@ install commands use npm; use bun here.
 - Rojo 7.7 (`aftman.toml`) builds the place from `default.project.json`.
 - **Flamework v2 beta:** `@flamework-experimental/core`, `components` and `networking`, and
   `@flamework-experimental/transformer`, the tsconfig plugin, all pinned exactly at
-  2.0.0-beta.0. Every package shares one version; upgrade them together.
+  2.0.0-beta.1. Every package shares one version; upgrade them together.
 - Package manager: bun, one lockfile (`bun.lock`).
 
 ## Commands
@@ -41,7 +41,7 @@ install commands use npm; use bun here.
   Build first: the project maps `out/` and `include/`.
 - `bun run format` runs Prettier on `src/`: tabs, a width of 100, trailing commas.
 - Add packages with `bun add <name>`, or `bun add -d <name>` for build tools. Add a
-  `@flamework-experimental/*` package with `bun add --exact <name>@2.0.0-beta.0`, the version the
+  `@flamework-experimental/*` package with `bun add --exact <name>@2.0.0-beta.1`, the version the
   others have. It needs no mapping: `default.project.json` maps the whole scope.
 
 ## Long-running commands: don't poll
